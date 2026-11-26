@@ -1,0 +1,3 @@
+secrets/
+*.pass
+__pycache__/

@@ -1,1 +1,16 @@
-hello everyone my name is Quan
+The Impact of Generative AI Usage on Self-Directed Learning Skills Among University Students
+
+1. Abstract
+This study investigates the impact of generative artificial intelligence (AI) tools on the self-directed learning skills of university students. Data was collected through an online survey administered to [insert number] undergraduate students across various academic disciplines. The findings highlight how AI enhances information retrieval and brainstorming while identifying the risk of diminished critical thinking caused by over-reliance. Based on these insights, the paper proposes practical strategies for students to use AI responsibly without compromising academic autonomy.
+2. Introduction
+The rapid advancement of generative AI tools, such as ChatGPT and Gemini, has transformed how university students access and process knowledge. Many learners rely on AI to summarize readings, generate essay outlines, and clarify complex concepts. However, excessive dependence on these platforms may discourage students from reading primary sources and weaken independent problem-solving abilities. Therefore, this study aims to answer the following research question: How does the frequency and manner of AI usage affect students' self-directed learning habits?
+3. Literature Review
+This research is grounded in Self-Directed Learning (SDL) theory, which emphasizes learners' initiative in setting goals, locating resources, and evaluating outcomes. In digital learning environments, AI acts as a virtual assistant that reduces the time spent synthesizing information. Nevertheless, existing studies suggest that the educational value of AI depends heavily on the user's information literacy and ability to critically verify outputs.
+4. Methodology
+A quantitative research design was employed using a structured online questionnaire. The sample consisted of [N] undergraduate students from [University Name], surveyed during [Month/Year]. The instrument utilized a 5-point Likert scale to measure three core variables: frequency of AI usage, fact-checking habits, and self-directed learning engagement. Descriptive statistics and correlation analysis were used to examine relationships among these variables.
+5. Results and Discussion
+(Note: Replace this section with your actual findings after conducting the survey)
+Survey results indicate that [X%] of respondents use generative AI tools weekly for academic tasks. Students who utilize AI primarily for brainstorming and cross-referencing with textbooks demonstrate higher levels of self-directed learning. Conversely, students who copy AI-generated responses directly report greater difficulty with in-depth analysis and independent exams. These findings confirm that AI supports learning effectiveness only when paired with active cognitive engagement.
+6. Conclusion and Recommendations
+Generative AI is a valuable academic support tool, yet it cannot replace independent human reasoning. Students should develop habits of critical questioning and verify AI outputs against peer-reviewed sources. Furthermore, educators should establish clear guidelines for transparent AI usage and design assessments that evaluate genuine critical thinking.
+

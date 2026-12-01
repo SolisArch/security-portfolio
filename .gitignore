@@ -1,3 +1,4 @@
 secrets/
 *.pass
 __pycache__/
+big.txt
